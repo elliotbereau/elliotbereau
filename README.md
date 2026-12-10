@@ -1,16 +1,19 @@
-## Hi there 👋
+# Elliot Béreau
 
-<!--
-**elliotbereau/elliotbereau** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Engineering student at École Centrale de Lyon, also pursuing studies in economics and management at Université Lumière Lyon 2. My academic work focuses on applied mathematics, scientific computing and quantitative finance.
 
-Here are some ideas to get you started:
+I use this profile to document scientific and computational projects, including their assumptions, methods and limitations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected projects
+
+### [Spread Option Pricing & Hedging](https://github.com/elliotbereau/spread-option-pricing)
+Collaborative research project with Maxence Latreuille, supervised by Christian de Peretti at École Centrale de Lyon. The work studies pricing, Greeks and hedging for two-asset spread options, with applications to energy markets. The repository currently includes correlated-GBM simulation, Monte Carlo valuation, Margrabe pricing for the exchange-option case, two-asset delta hedging and a shared methods benchmark. Further models and comparisons remain in progress.
+
+### [Nonlinear Dynamics & Numerical Optimisation](https://github.com/elliotbereau/neural-dynamics)
+Individual applied-mathematics project on a continuous-time network of coupled nonlinear differential equations. It examines equilibria and connectivity structures, calibrates a connectivity matrix using an analytical gradient and gradient descent, and explores stochastic inputs and uncertainty propagation with Monte Carlo simulation.
+
+## Areas of work
+
+Applied mathematics · Numerical optimisation · Scientific computing · Stochastic modelling · Derivatives pricing and hedging
+
+The repositories distinguish implemented work from proposed extensions. Numerical results are reported with the model assumptions and are not presented as market performance.
